@@ -63,7 +63,7 @@ jobs:
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
-          name: APKs
+          name: debug-apks
           path: '**/build/outputs/apk/debug/*.apk'
 
       - name: Upload JVM local test results (XML)
